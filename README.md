@@ -14,7 +14,7 @@ I have 3+ years of experience building responsive web applications with React.js
 
 | Project | Description |
 | --- | --- |
-| [Khotwah](https://khotwah.com/) | Arabic online learning academy website, built with Next.js (frontend) |
+| [Lbeet](https://lbeet.com/) | Arabic e-commerce store for home goods and kitchenware, built with Next.js and React |
 | [Tafra Tech](https://tafra-tech.com/) | Live education platform |
 | [Salonaty](https://salonaty.com/) | Live salon website |
 | [Portfolio](https://ahmedwal7d.github.io/portfolio/) | My personal portfolio website |
@@ -28,4 +28,3 @@ I have 3+ years of experience building responsive web applications with React.js
 - 📧 ahmedwal7ed@gmail.com
 
 Open to full-time opportunities, remote or onsite.
-
